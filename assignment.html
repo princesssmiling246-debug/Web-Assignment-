@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile</title>
+
+    <!-- CSS connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card">
+        <h1>Student Profile</h1>
+
+        <p><b>Name:</b> <span id="name">Your Name</span></p>
+        <p><b>Age:</b> <span id="age">18</span></p>
+        <p><b>Course:</b> <span id="course">Web Development</span></p>
+        <p><b>Status:</b> <span id="status">Offline</span></p>
+
+        <div class="buttons">
+            <button class="login" onclick="login()">Login</button>
+            <button class="logout" onclick="logout()">Logout</button>
+            <button class="change" onclick="changeCourse()">Change Course</button>
+        </div>
+    </div>
+
+    <!-- JavaScript connection -->
+    <script src="script.js"></script>
+</body>
+</html>
